@@ -1,0 +1,10 @@
+{
+  "scene": "joint-narrow",
+  "key": "e1",
+  "expected_version": 0,
+  "op": "step",
+  "tick": 1,
+  "a": 0,
+  "f1": "-5/2",
+  "f2": "29/2"
+}

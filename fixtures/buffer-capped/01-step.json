@@ -1,0 +1,11 @@
+{
+  "scene": "buffer-capped",
+  "key": "e1",
+  "expected_version": 0,
+  "op": "step",
+  "tick": 1,
+  "w": 2,
+  "ambient": 20,
+  "candidate_r": 5,
+  "candidate_w": 2
+}

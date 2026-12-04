@@ -1,0 +1,11 @@
+{
+  "scene": "buffer-normal",
+  "key": "e1",
+  "expected_version": 0,
+  "op": "step",
+  "tick": 1,
+  "w": 2,
+  "ambient": 20,
+  "candidate_r": 0,
+  "candidate_w": 0
+}

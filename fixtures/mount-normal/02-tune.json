@@ -1,0 +1,8 @@
+{
+  "scene": "mount-normal",
+  "key": "e2",
+  "expected_version": 1,
+  "op": "tune",
+  "expected_tune_generation": 1,
+  "new_k": 2
+}

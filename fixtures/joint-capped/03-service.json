@@ -1,0 +1,6 @@
+{
+  "scene": "joint-capped",
+  "key": "e3",
+  "expected_version": 1,
+  "op": "service"
+}

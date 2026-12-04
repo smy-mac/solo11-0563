@@ -1,0 +1,8 @@
+{
+  "scene": "joint-pass",
+  "key": "e3",
+  "expected_version": 1,
+  "op": "retest",
+  "tick": 1,
+  "expected_tune_generation": 2
+}

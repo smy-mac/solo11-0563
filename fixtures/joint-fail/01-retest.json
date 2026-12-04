@@ -1,0 +1,8 @@
+{
+  "scene": "joint-fail",
+  "key": "e1",
+  "expected_version": 0,
+  "op": "retest",
+  "tick": 1,
+  "expected_tune_generation": 1
+}

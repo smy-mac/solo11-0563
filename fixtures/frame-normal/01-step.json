@@ -1,0 +1,10 @@
+{
+  "scene": "frame-normal",
+  "key": "e1",
+  "expected_version": 0,
+  "op": "step",
+  "tick": 1,
+  "a": 0,
+  "f1": 0,
+  "f2": 0
+}

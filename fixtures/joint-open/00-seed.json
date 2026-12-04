@@ -1,0 +1,20 @@
+{
+  "scene": "joint-open",
+  "kind": "joint",
+  "x1": 0,
+  "x2": 0,
+  "v1": 0,
+  "v2": -1,
+  "limit1": "3/4",
+  "limit2": "3/4",
+  "k": 1,
+  "R": 5,
+  "e": "1/2",
+  "C": 1,
+  "H": 18,
+  "T": 20,
+  "ambient": 20,
+  "state": "RUNNING",
+  "y": 0,
+  "vy": 1
+}

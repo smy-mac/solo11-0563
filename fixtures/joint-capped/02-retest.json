@@ -1,0 +1,8 @@
+{
+  "scene": "joint-capped",
+  "key": "e2",
+  "expected_version": 1,
+  "op": "retest",
+  "tick": 2,
+  "expected_tune_generation": 1
+}

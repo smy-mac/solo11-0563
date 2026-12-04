@@ -1,0 +1,8 @@
+{
+  "scene": "joint-capped",
+  "key": "e4",
+  "expected_version": 2,
+  "op": "tune",
+  "expected_tune_generation": 1,
+  "new_k": 2
+}

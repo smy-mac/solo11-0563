@@ -1,0 +1,6 @@
+{
+  "scene": "mount-normal",
+  "key": "e1",
+  "expected_version": 0,
+  "op": "lock"
+}
